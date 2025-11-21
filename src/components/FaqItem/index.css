@@ -1,0 +1,42 @@
+.faq-box {
+  border: 1px solid #d7dae6;
+  border-radius: 10px;
+  list-style-type: none;
+  margin-bottom: 15px;
+  margin-right: 15px;
+  flex-wrap: wrap;
+  width: 90%;
+}
+.question-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+.question {
+  font-size: 13px;
+  color: #52606d;
+}
+hr {
+  border: 1px solid #e4e7eb;
+  width:98%;
+}
+.answer{
+  color:#9aa5b1;
+  padding:20px;
+}
+.op {
+  width: 20px;
+  height: 20px;
+  margin-left: 10px;
+}
+.btn {
+  outline: none;
+  background-color: transparent;
+  border-style: none;
+}
+@media (min-width: 768px) {
+  .question {
+    font-size: 25px;
+  }
+}
